@@ -34,6 +34,7 @@ ament_target_dependencies(main_node rclcpp)
 #adding libraries==============================================================================
 
 #Kalman_Filter
+add_subdirectory("${CURRENT_ROS2_WORKSPACE_DIRECTORY}/ros2_libraries/math" "${DEPENDENCY_BUILDS_DIRECTORY}/Math")
 add_subdirectory("${CURRENT_ROS2_WORKSPACE_DIRECTORY}/ros2_libraries/extended_kalman_filter" "${DEPENDENCY_BUILDS_DIRECTORY}/extended_kalman_filter")
 
 #linking the needed created libraries
